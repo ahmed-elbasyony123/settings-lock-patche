@@ -22,9 +22,13 @@ Click the button below, or manually add this repository URL to Morphe Manager al
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/ahmed-elbasyony123/ahmed-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-#### A list of compatible apps and patches will automatically be updated here by the release workflow.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Reddit**](PATCHES.md#reddit-comredditfrontpage) | 1 | — | [`com.reddit.frontpage`](https://play.google.com/store/apps/details?id=com.reddit.frontpage) |
+| 2 | [**YouTube**](PATCHES.md#youtube-comgoogleandroidyoutube) | 1 | — | [`com.google.android.youtube`](https://play.google.com/store/apps/details?id=com.google.android.youtube) |
+| 3 | [**YouTube Music**](PATCHES.md#youtube-music-comgoogleandroidappsyoutubemusic) | 1 | — | [`com.google.android.apps.youtube.music`](https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally

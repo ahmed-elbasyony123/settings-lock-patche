@@ -10,18 +10,17 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.ahmed_elbasyony123"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
-        license = "GPLv3"
+        name = "Ahmed's Morphe Patches"
+        description = "Standalone add-on patch adding PIN and countdown delay protection to app settings for use with Morphe"
+        source = "git@github.com:ahmed-elbasyony123/ahmed-morphe-patches.git"
+        author = "ahmed-elbasyony123"
+        contact = "https://github.com/ahmed-elbasyony123/ahmed-morphe-patches/issues"
+        website = "https://github.com/ahmed-elbasyony123/ahmed-morphe-patches"
+        license = "GNU General Public License v3.0, with additional GPL section 7 requirements"
     }
 }
 

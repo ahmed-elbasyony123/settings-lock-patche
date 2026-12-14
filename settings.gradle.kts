@@ -1,4 +1,4 @@
-rootProject.name = "ahmed-morphe-patches"
+rootProject.name = "settings-lock-patche"
 
 pluginManagement {
     repositories {

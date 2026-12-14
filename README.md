@@ -13,16 +13,16 @@ Standalone third-party add-on patch bundle adding **Settings lock / Parental con
 
 ### How to use this add-on patch
 
-Click the button below, or manually add this repository URL to Morphe Manager alongside official Morphe Patches: `https://github.com/ahmed-elbasyony123/ahmed-morphe-patches`
+Click the button below, or manually add this repository URL to Morphe Manager alongside official Morphe Patches: `https://github.com/ahmed-elbasyony123/settings-lock-patche`
 
-<a href="https://morphe.software/add-source?github=ahmed-elbasyony123/ahmed-morphe-patches">
+<a href="https://morphe.software/add-source?github=ahmed-elbasyony123/settings-lock-patche">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/ahmed-elbasyony123/ahmed-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.1-dev.1](https://github.com/ahmed-elbasyony123/settings-lock-patche/releases/tag/v1.0.1-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|

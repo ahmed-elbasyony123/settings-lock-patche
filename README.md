@@ -13,9 +13,9 @@ Standalone third-party add-on patch bundle adding **Settings lock / Parental con
 
 ### How to use this add-on patch
 
-Click the button below, or manually add this repository URL to Morphe Manager alongside official Morphe Patches: `https://github.com/ahmed-elbasyony123/ahmed-morphe-patches`
+Click the button below, or manually add this repository URL to Morphe Manager alongside official Morphe Patches: `https://github.com/ahmed-elbasyony123/settings-lock-patche`
 
-<a href="https://morphe.software/add-source?github=ahmed-elbasyony123/ahmed-morphe-patches">
+<a href="https://morphe.software/add-source?github=ahmed-elbasyony123/settings-lock-patche">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 

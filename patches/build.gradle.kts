@@ -16,10 +16,10 @@ patches {
     about {
         name = "Ahmed's Morphe Patches"
         description = "Standalone add-on patch adding PIN and countdown delay protection to app settings for use with Morphe"
-        source = "git@github.com:ahmed-elbasyony123/ahmed-morphe-patches.git"
+        source = "git@github.com:ahmed-elbasyony123/settings-lock-patche.git"
         author = "ahmed-elbasyony123"
-        contact = "https://github.com/ahmed-elbasyony123/ahmed-morphe-patches/issues"
-        website = "https://github.com/ahmed-elbasyony123/ahmed-morphe-patches"
+        contact = "https://github.com/ahmed-elbasyony123/settings-lock-patche/issues"
+        website = "https://github.com/ahmed-elbasyony123/settings-lock-patche"
         license = "GNU General Public License v3.0, with additional GPL section 7 requirements"
     }
 }
